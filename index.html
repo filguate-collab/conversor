@@ -1,8 +1,38 @@
-<html>
-    <head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
-        <link rel="stylesheet" href="index.css">
-    </head>
-    <body>
-        <script src="index.js"></script>
-    </body>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Estructura HTML</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--fonts-->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="head">
+        <h1>Metric/Imperial Unit Conversion</h1>
+        <input type="text" id="imput-number">
+        <button id="convert">Convert</button>
+    </div>
+    <div class="conversions-container">
+        <div class="result-container">
+            <h3>Length (Meter/Feet)</h3>
+            <p id="feet-result"> </p>
+        </div>
+        <div class="result-container">
+            <h3>Volume (Meter/Feet)</h3>
+            <p id="gallons-result"> </p>
+        </div>
+        <div class="result-container">
+            <h3>Mass (Kilograms/Pounds)</h3>
+            <p id="pounds-result"> </p>
+        </div>
+
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+
 </html>
